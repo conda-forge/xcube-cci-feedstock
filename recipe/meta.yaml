@@ -1,5 +1,5 @@
 {% set name = "xcube-cci" %}
-{% set version = "0.14.2" %}
+{% set version = "0.14.3" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://github.com/esa-cci/xcube-cci/archive/v{{ version }}.tar.gz
-  sha256: d9d88a5bde23b2f3e6d06b75bde0d9c2b6ad717e0b819ded9632ae08586c62d8
+  sha256: 99db960b01913bad423769223fcd112f5ba7900a22a0feb652f7520af1caac22
 
 build:
   number: 0
